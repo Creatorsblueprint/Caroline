@@ -42,7 +42,18 @@ const Footer = ({ setActiveNav }) => {
 
             </div>
             <motion.hr variants={softFadeIn} />
-            <motion.p variants={softFadeIn}>© {new Date().getFullYear()} Caroline Labouchere. All rights reserved.| www.creatorsblueprint.net</motion.p>
+            <motion.p variants={softFadeIn}>
+                © {new Date().getFullYear()} Caroline Labouchere. All rights reserved.{' '}
+                <span aria-hidden="true" style={{ opacity: 0.45, margin: '0 0.3rem' }}>·</span>{' '}
+                <a
+                    href="https://daydream.ae"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{ color: 'inherit', textDecoration: 'none', opacity: 0.72 }}
+                >
+                    Built by Daydream
+                </a>
+            </motion.p>
         </motion.div>
     );
 };
